@@ -15,7 +15,7 @@ jobs:
           key: ${{ secrets.PASSWORD }}
           script_stop: true
           script: |
-            cd /home/ubuntu/myWebservice
+            cd /home/ubuntu/myWebService
             git pull origin main
             sudo fuser -k -n tcp 8082 || true
             nohup java -jar *.jar > ./output.log 2>&1 &
